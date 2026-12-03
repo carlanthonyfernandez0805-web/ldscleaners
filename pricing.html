@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing &amp; Estimates | LSD Cleaners</title>
+<meta name="description" content="Estimate your residential or commercial cleaning in CAD with the LSD Cleaners calculators.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div id="lsd-dark-page">
+
+  <header class="dk-header">
+    <div class="wrap dk-nav">
+      <a class="dk-brand" href="index.html">
+        <img class="dk-brand-logo" src="https://files.leadconnectorhq.com/file/6b0dd88b3abd65885565503a/whatsapp-image-2026-11-11-at-3-38-02-am-2.jpeg" alt="LSD Cleaners logo">
+        <div>
+          <strong>LSD CLEANERS</strong>
+          <small>TORONTO &amp; GTA</small>
+        </div>
+      </a>
+      <nav class="dk-links" aria-label="Main navigation">
+        <a href="cleaning.html">Cleaning</a>
+        <a href="gallery.html">Before &amp; After</a>
+        <a class="active" href="pricing.html" aria-current="page">Pricing</a>
+        <a href="faq.html">FAQs</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="dk-right">
+        <a class="btn btn-dark-outline" href="contact.html">Free Quote</a>
+        <a class="btn btn-gold" href="https://api.leadconnectorhq.com/widget/form/tLfS4lYDzGurEE6j0C0A" target="_blank" rel="noopener noreferrer">Book Now</a>
+        <button class="dk-menu-btn" id="dk-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="dk-mobile-drawer" id="dk-mobile-drawer">
+      <a href="cleaning.html">Cleaning Services</a>
+      <a href="gallery.html">Before &amp; After</a>
+      <a class="active" href="pricing.html">Pricing &amp; Calculators</a>
+      <a href="faq.html">FAQs</a>
+      <a href="contact.html">Get a Free Quote</a>
+    </div>
+  </header>
+
+  <!-- CHANGE: headline kept, sub-headline removed, and the three blocks of
+       body copy replaced with icons (house / building / hammer). -->
+  <section class="page-banner">
+    <div class="wrap">
+      <div class="eyebrow-pill">
+        <svg class="inline-svg" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="16" y2="10"/><line x1="8" y1="14" x2="12" y2="14"/></svg>
+        <span>INTERACTIVE ESTIMATION &amp; CALCULATORS</span>
+      </div>
+      <h1>Ready to See Your Cleaning Options?</h1>
+    </div>
+  </section>
+
+  <section class="band" id="calculators">
+    <div class="wrap">
+
+      <div class="options-3">
+        <div class="option-box">
+          <div class="icon-box icon-box-lg">
+            <svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"/></svg>
+          </div>
+          <strong>Residential Sizing</strong>
+        </div>
+        <div class="option-box highlight">
+          <div class="icon-box icon-box-lg">
+            <svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="9" y1="6" x2="9" y2="6.01"/><line x1="15" y1="6" x2="15" y2="6.01"/><line x1="9" y1="10" x2="9" y2="10.01"/><line x1="15" y1="10" x2="15" y2="10.01"/><line x1="9" y1="14" x2="9" y2="14.01"/><line x1="15" y1="14" x2="15" y2="14.01"/><path d="M10 22v-4h4v4"/></svg>
+          </div>
+          <strong>Commercial Rate Card</strong>
+        </div>
+        <div class="option-box">
+          <div class="icon-box icon-box-lg">
+            <svg viewBox="0 0 24 24"><path d="M15 12l-8.4 8.4a1.5 1.5 0 1 1-2.1-2.1L12 9.9"/><path d="M18 15l4-4"/><path d="M21.5 11.5l-1.9-1.9A2 2 0 0 1 19 8.2V7l-2.3-2.3a6 6 0 0 0-4.2-1.7L9 3l.9.8A6.2 6.2 0 0 1 12 8.4V10l2 2h1.2a2 2 0 0 1 1.4.6l1.9 1.9"/></svg>
+          </div>
+          <strong>Custom &amp; Post-Renovation Quotes</strong>
+        </div>
+      </div>
+
+      <div class="calc-two">
+
+        <!-- Residential Calculator -->
+        <div class="panel-dark">
+          <span class="eyebrow">RESIDENTIAL CALCULATOR</span>
+          <h3 style="font-size:1.35rem;margin-bottom:16px;">Home Cleaning Estimate</h3>
+          <form id="dk-res-form" novalidate>
+            <div class="field">
+              <label for="dk-res-service">Cleaning service *</label>
+              <select id="dk-res-service">
+                <option value="">Choose a cleaning service</option>
+                <option value="weekly">Weekly Cleaning</option>
+                <option value="biweekly">Biweekly Cleaning</option>
+                <option value="monthly">Monthly Cleaning</option>
+                <option value="deep">Deep Cleaning</option>
+                <option value="move">Move-In / Move-Out Cleaning</option>
+                <option value="post">Post-Renovation Cleaning</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="dk-res-sqft">Square footage to clean *</label>
+              <input id="dk-res-sqft" type="number" min="1" step="1" placeholder="e.g., 1500">
+            </div>
+            <div class="field">
+              <label for="dk-res-baths">Bathrooms (full = 1, powder = 0.5) *</label>
+              <input id="dk-res-baths" type="number" min="0" step="0.5" placeholder="e.g., 2.5">
+            </div>
+            <p id="dk-res-error" style="color:#f87171;font-size:0.9rem;font-weight:700;display:none;"></p>
+            <button class="btn btn-gold" type="submit">GET RESIDENTIAL ESTIMATE &rarr;</button>
+          </form>
+          <div id="dk-res-out" style="display:none;margin-top:20px;padding:20px;border-radius:12px;background:#1c1b16;border:1px solid var(--gold-border);">
+            <small id="dk-res-label" style="display:block;color:var(--gold-bright);font-weight:800;font-size:0.78rem;letter-spacing:0.1em;"></small>
+            <strong id="dk-res-price" style="display:block;font-size:1.75rem;margin:6px 0;"></strong>
+            <p id="dk-res-note" style="font-size:0.92rem;color:var(--muted);margin-bottom:14px;"></p>
+            <a class="btn btn-gold" href="contact.html">GET MY FREE QUOTE &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Commercial Calculator -->
+        <div class="panel-dark" id="commercial-calc">
+          <span class="eyebrow">COMMERCIAL CALCULATOR</span>
+          <h3 style="font-size:1.35rem;margin-bottom:16px;">Business Cleaning Estimate</h3>
+          <form id="dk-com-form" novalidate>
+            <div class="field">
+              <label for="dk-com-prop">Property type</label>
+              <select id="dk-com-prop"></select>
+            </div>
+            <div class="field">
+              <label for="dk-com-sqft">Cleanable area (sq. ft.) *</label>
+              <input id="dk-com-sqft" type="text" inputmode="decimal" placeholder="e.g., 10,000">
+            </div>
+            <div class="field">
+              <label for="dk-com-freq">Cleaning frequency</label>
+              <select id="dk-com-freq"></select>
+            </div>
+            <p id="dk-com-error" style="color:#f87171;font-size:0.9rem;font-weight:700;display:none;"></p>
+            <button class="btn btn-gold" type="submit">UPDATE COMMERCIAL ESTIMATE &rarr;</button>
+          </form>
+          <div id="dk-com-out" style="display:none;margin-top:20px;padding:20px;border-radius:12px;background:#1c1b16;border:1px solid var(--gold-border);">
+            <div id="dk-com-meta" style="color:var(--gold-bright);font-weight:700;font-size:0.94rem;margin-bottom:6px;"></div>
+            <div id="dk-com-total" style="font-size:1.65rem;font-weight:800;margin-bottom:6px;"></div>
+            <div id="dk-com-sub" style="font-size:0.92rem;color:var(--muted);"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="cta-panel">
+        <h2>Need a <span>custom quote?</span></h2>
+        <p>Post-renovation cleans and homes over 3,000 sq. ft. route directly to a personalized quote.</p>
+        <div class="cta-panel-actions">
+          <a class="btn btn-gold btn-lg" href="contact.html">GET MY FREE QUOTE &rarr;</a>
+          <a class="btn btn-dark-outline" href="cleaning.html">VIEW ALL CLEANING OPTIONS</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="dk-footer">
+    <div class="wrap">
+      <div class="dk-footer-grid">
+        <div>
+          <div class="dk-brand" style="margin-bottom:14px;">
+            <img class="dk-brand-logo" src="https://files.leadconnectorhq.com/file/6b0dd88b3abd65885565503a/whatsapp-image-2026-11-11-at-3-38-02-am-2.jpeg" alt="LSD Cleaners Inc. logo">
+            <div>
+              <strong>LSD Cleaners Inc.</strong>
+              <small>TORONTO &amp; GTA</small>
+            </div>
+          </div>
+          <p style="margin-bottom:10px;">Professional cleaning designed to give you one less thing to worry about. Reliable, detailed, and simple to book.</p>
+          <p style="margin:0;font-size:0.86rem;">A division of LSD Group of Companies.</p>
+        </div>
+        <div>
+          <h4>SERVICES</h4>
+          <a href="cleaning.html">Residential Cleaning</a>
+          <a href="cleaning.html">Regular Cleaning</a>
+          <a href="cleaning.html">Deep Cleaning</a>
+          <a href="cleaning.html">Condo Cleaning</a>
+          <a href="cleaning.html">Post-Renovation Cleaning</a>
+          <a href="pricing.html#commercial-calc">Office &amp; Commercial Cleaning</a>
+        </div>
+        <div>
+          <h4>QUICK LINKS</h4>
+          <a href="cleaning.html">Cleaning</a>
+          <a href="gallery.html">Before &amp; After</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="faq.html">FAQs</a>
+          <a href="contact.html">Contact</a>
+          <a href="https://api.leadconnectorhq.com/widget/form/tLfS4lYDzGurEE6j0C0A" target="_blank" rel="noopener noreferrer" style="color:var(--gold-bright);font-weight:700;">Book Now</a>
+        </div>
+        <div>
+          <h4>CUSTOMER INQUIRIES</h4>
+          <a href="mailto:info@lsdcleaners.ca">info@lsdcleaners.ca</a>
+          <p style="margin:10px 0 14px;">Serving homes and businesses across Toronto and the GTA.</p>
+          <a href="contact.html" style="color:var(--gold-bright);font-weight:700;">GET MY FREE QUOTE &rarr;</a>
+        </div>
+      </div>
+      <div class="dk-footer-bottom">
+        <span>&copy; 2026 LSD Cleaners Inc. All Rights Reserved.</span>
+        <div style="display:flex;gap:20px;">
+          <a href="/privacy-policy" style="display:inline;margin:0;">Privacy Policy</a>
+          <a href="/terms-and-conditions" style="display:inline;margin:0;">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
